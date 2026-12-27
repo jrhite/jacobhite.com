@@ -1213,6 +1213,13 @@ export const references: Reference[] = [
     url: 'https://iris.peabody.vanderbilt.edu/module/pmr/cresource/q2/p07/',
   },
   {
+    id: 'moreland-university-nd-case-studies',
+    author: 'Moreland University.',
+    date: 'n.d.',
+    rest: '_Case studies_ [Activity resource, Module 5, Unit 2]. TEACH-NOW.',
+    url: 'https://docs.google.com/document/d/1X4NXt6BobqRndjFLZT0gPQCs36pVFWzfoZ8dSpwQrGY/edit',
+  },
+  {
     id: 'moreland-university-2021-async',
     author: "Moreland University.",
     date: '2021, March 30',
@@ -1677,6 +1684,7 @@ export const citations: Record<string, string[]> = {
     'yopp-1995',
     'zutell-1991',
     'shanahan-2008',
+    'moreland-university-nd-case-studies',
   ],
 };
 
