@@ -1,0 +1,48 @@
+---
+/**
+ * The blank chart a student fills in after each reading with the fluency rubric.
+ * Ruled, unlike the site's prose tables, because empty cells need visible edges
+ * to read as places to write.
+ */
+const readings = ['First reading', 'Second reading', 'Final reading'];
+const tracked = ['Date', 'Words correct per minute', 'Accuracy', 'Rate', 'Prosody', 'Technical terms', 'Understanding'];
+---
+
+<table class="growth">
+  <thead>
+    <tr>
+      <th scope="col">What I am tracking</th>
+      {readings.map((r) => <th scope="col">{r}</th>)}
+    </tr>
+  </thead>
+  <tbody>
+    {
+      tracked.map((t) => (
+        <tr>
+          <th scope="row">{t}</th>
+          {readings.map(() => <td />)}
+        </tr>
+      ))
+    }
+  </tbody>
+</table>
+
+<style>
+  .growth {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: var(--t-sm);
+    background: var(--bg-raised);
+  }
+
+  .growth.growth :is(th, td) {
+    padding: var(--s-2) var(--s-3);
+    border: 1px solid var(--border);
+    overflow-wrap: break-word;
+  }
+
+  .growth thead th {
+    background: var(--accent-soft);
+  }
+</style>

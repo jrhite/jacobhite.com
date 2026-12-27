@@ -1380,6 +1380,26 @@ export const references: Reference[] = [
     rest: "A test for assessing phonemic awareness in young children. _The Reading Teacher, 49_(1), 20–29.",
   },
   {
+    id: 'brookhart-2013',
+    author: 'Brookhart, S. M.',
+    date: '2013',
+    rest: '_How to create and use rubrics for formative assessment and grading._ ASCD.',
+  },
+  {
+    id: 'hasbrouck-nd',
+    author: 'Hasbrouck, J.',
+    date: 'n.d.',
+    rest: '_Understanding and assessing fluency._ Reading Rockets.',
+    url: 'https://www.readingrockets.org/topics/assessment-and-evaluation/articles/understanding-and-assessing-fluency',
+  },
+  {
+    id: 'rasinski-2006',
+    author: 'Rasinski, T. V.',
+    date: '2006',
+    rest: 'Reading fluency instruction: Moving beyond accuracy, automaticity, and prosody. _The Reading Teacher, 59_(7), 704–706.',
+    url: 'https://doi.org/10.1598/RT.59.7.10',
+  },
+  {
     id: 'zutell-1991',
     author: "Zutell, J., & Rasinski, T. V.",
     date: '1991',
@@ -1685,6 +1705,9 @@ export const citations: Record<string, string[]> = {
     'zutell-1991',
     'shanahan-2008',
     'moreland-university-nd-case-studies',
+    'brookhart-2013',
+    'hasbrouck-nd',
+    'rasinski-2006',
   ],
 };
 

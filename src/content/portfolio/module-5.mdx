@@ -9,12 +9,15 @@ sourcePath: /module/module-5-ed-505
 ---
 
 import ActivityTabs from '../../components/ActivityTabs.astro';
+import FluencyGrowthChart from '../../components/FluencyGrowthChart.astro';
+import FluencyRubric from '../../components/FluencyRubric.astro';
 import References from '../../components/References.astro';
 
 export const TABS = [
   { id: 'u1a1', group: 'Unit 1 · Understanding, Designing, and Administering Assessments', label: 'Activity 1: Understanding formative assessments' },
   { id: 'u1a2', group: 'Unit 1 · Understanding, Designing, and Administering Assessments', label: 'Activity 2: Formal and informal literacy assessments' },
   { id: 'u2a1', group: 'Unit 2 · Evaluating Student Performance', label: 'Activity 1: Progress monitoring and identifying student needs' },
+  { id: 'u2a2', group: 'Unit 2 · Evaluating Student Performance', label: 'Activity 2: Monitoring and assessing components of fluency' },
   { id: 'references', label: 'References' },
 ];
 
@@ -224,6 +227,48 @@ tell whether the support is working.
 The data show a gap between what Alex can say and what he can put in writing. His 40th percentile writing score suggests that he can close this gap with targeted classroom support. One short weekly writing sample, a rubric score every two weeks, and brief conferences will show whether the plan is working without adding a heavy testing load. I will review the results with Alex every two weeks and share his progress with his family at weeks 4 and 8. If he falls below the expected progress for four weeks in a row, I will change the strategy. If he still does not improve, I will ask the school's student support team for help.
 
 This plan depends on steady practice from Alex and consistent follow-through from me, and seeing his own growth on a graph should help him build the confidence in writing that he already has in math and science.
+
+</Fragment>
+
+<Fragment slot="u2a2">
+
+### Unit 2, Activity 2: Monitoring and assessing components of fluency
+
+A parallel rubric that Grade 10 computer science students and I use together to
+listen for accuracy, rate and prosody, with a growth chart and a reflection on
+how the rubric shapes my corrective feedback.
+
+#### Oral reading fluency rubric
+
+**Grade:** 10 · **Subject:** Computer Science (Introduction to Python)
+
+- **Reading task:** Read a short passage from the Python documentation aloud for one minute, then explain it in your own words.
+- **Skills:** accuracy, rate, and prosody (phrasing and expression)
+- **Content:** technical terms and the key ideas of the passage
+
+<FluencyRubric />
+
+**Scoring note:** Accuracy is the number of words read correctly divided by the total number of words read. Words that a student self-corrects are not counted as errors (Hasbrouck, n.d.). The accuracy percentages are starting points I chose for this class, and I will adjust them as I collect data.
+
+#### How to use this rubric to monitor your own reading
+
+Use this rubric to coach yourself, not just to see a score. Record yourself reading the passage aloud for one minute. Then listen to the recording and follow along in the text. Circle any word you misread, and draw a slash wherever you paused. For each row of the rubric, highlight the description that sounds most like your reading today. Next, pick one row to work on, read the description one level higher, and write your goal in the growth chart. Practice the passage two or three more times, record yourself again, and check whether you moved closer to that description. Reading as fast as you can is not the goal. The goal is to read clearly enough that you and your listener both understand the text.
+
+#### My goals and growth
+
+Fill in the chart after each reading. Write your level (1–4) for each row of the rubric.
+
+<FluencyGrowthChart />
+
+**My goal:** I am at Level \_\_\_\_ in \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. To reach Level \_\_\_\_, I will \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ by \_\_\_\_\_\_\_\_\_\_\_\_ (date).
+
+**My growth:** My reading improved in \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ because \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
+
+#### Reflection
+
+A parallel rubric helps me give corrective feedback because it turns a general comment, such as “read more fluently,” into a specific next step. Brookhart (2013) explains that rubrics describe a performance instead of judging it, and that using them formatively can show students what to do next. Each row of my rubric uses the same wording at every level and changes only how much or how often, so a student can see exactly what separates Level 2 from Level 3. Separate rows also keep me from treating speed as fluency. When I recently timed two adult volunteers, the one who read much faster ran some words together and scored lower on a separate comprehension test. That was only two people, but it fits Rasinski's (2006) concern that a narrow focus on reading rate can produce faster readers who do not understand more. For that reason, my rubric scores accuracy, rate, and prosody separately and also checks technical terms and understanding.
+
+For example, suppose a Grade 10 student reads 150 words of a passage about `for` loops in one minute and makes four errors. She reads 97% of the words correctly (Level 3) and pronounces the technical terms well, but she often reads past periods and runs code into the next sentence, so her prosody is at Level 2. I would tell her, “You read 97% of the words correctly, including *iterate* and *sequence*. In prosody, you are at Level 2 because your voice sometimes matched the punctuation. To reach Level 3, draw a slash at each comma and period and on both sides of `for i in range(5)`. Listen to me read the first two sentences, then read them again and pause at each slash.” She would write that goal in her growth chart, practice with a partner, and record a second reading. We would then compare both recordings with the same descriptions, so the feedback leads to practice and visible growth instead of ending with a score.
 
 </Fragment>
 

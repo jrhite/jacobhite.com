@@ -1,0 +1,136 @@
+---
+/**
+ * Module 5, Unit 2, Activity 2: the oral reading fluency rubric. One card per
+ * component with its four levels side by side, because five columns of sentences
+ * neither fit the reading column nor survive a phone. The levels keep identical
+ * wording apart from how much or how often, so they read across as a scale.
+ */
+const levels = ['1 Beginning', '2 Developing', '3 Proficient', '4 Advanced'];
+
+const components = [
+  {
+    name: 'Accuracy',
+    kind: 'Skill',
+    levels: [
+      'I read fewer than 90% of the words correctly. I rarely correct my own mistakes.',
+      'I read 90–94% of the words correctly. I sometimes correct my own mistakes.',
+      'I read 95–97% of the words correctly. I usually correct my own mistakes.',
+      'I read 98–100% of the words correctly. I consistently correct my own mistakes.',
+    ],
+  },
+  {
+    name: 'Rate',
+    kind: 'Skill',
+    levels: [
+      'My pace is rarely steady and conversational. I rush or stall in most sentences.',
+      'My pace is sometimes steady and conversational. I rush or stall in some sentences.',
+      'My pace is usually steady and conversational. I rush or stall in a few sentences.',
+      'My pace is consistently steady and conversational. I rush or stall in almost no sentences.',
+    ],
+  },
+  {
+    name: 'Prosody',
+    kind: 'Skill',
+    levels: [
+      'I rarely group words into meaningful phrases. My voice rarely matches the punctuation and meaning.',
+      'I sometimes group words into meaningful phrases. My voice sometimes matches the punctuation and meaning.',
+      'I usually group words into meaningful phrases. My voice usually matches the punctuation and meaning.',
+      'I consistently group words into meaningful phrases. My voice consistently matches the punctuation and meaning.',
+    ],
+  },
+  {
+    name: 'Technical terms',
+    kind: 'Content',
+    levels: [
+      'I pronounce and explain few of the technical terms and code symbols correctly.',
+      'I pronounce and explain some of the technical terms and code symbols correctly.',
+      'I pronounce and explain most of the technical terms and code symbols correctly.',
+      'I pronounce and explain all of the technical terms and code symbols correctly.',
+    ],
+  },
+  {
+    name: 'Understanding',
+    kind: 'Content',
+    levels: [
+      "I explain few of the passage’s key ideas accurately in my own words.",
+      "I explain some of the passage’s key ideas accurately in my own words.",
+      "I explain most of the passage’s key ideas accurately in my own words.",
+      "I explain all of the passage’s key ideas accurately in my own words.",
+    ],
+  },
+];
+---
+
+<ol class="rubric">
+  {
+    components.map((c) => (
+      <li class="component">
+        <h5 class="component__name">
+          {c.name} <span class="component__kind">{c.kind}</span>
+        </h5>
+        <dl class="component__levels">
+          {c.levels.map((description, i) => (
+            <div>
+              <dt>{levels[i]}</dt>
+              <dd>{description}</dd>
+            </div>
+          ))}
+        </dl>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .rubric.rubric {
+    list-style: none;
+    padding: 0;
+    margin: var(--s-5) 0 0;
+    display: grid;
+    gap: var(--s-3);
+  }
+
+  .rubric > li.component {
+    margin-top: 0;
+    padding: var(--s-4) var(--s-5);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    background: var(--bg-raised);
+  }
+
+  .component__name {
+    font-family: var(--f-display);
+    font-size: var(--t-lg);
+  }
+
+  .component__kind,
+  .component__levels dt {
+    font-family: var(--f-mono);
+    font-size: var(--t-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-faint);
+  }
+
+  .component__kind {
+    margin-left: var(--s-2);
+  }
+
+  .component__levels {
+    margin: var(--s-3) 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: var(--s-3) var(--s-4);
+    font-size: var(--t-sm);
+  }
+
+  .component__levels dt {
+    margin-bottom: var(--s-1);
+    color: var(--accent);
+  }
+
+  .component__levels dd {
+    margin: 0;
+  }
+</style>
