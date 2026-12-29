@@ -24,14 +24,28 @@ interface Props {
    * gathered list at `/portfolio/references`; noise anywhere else.
    */
   linked?: boolean;
+  /**
+   * The activity tab this list closes. With `page` and `ids`, renders only
+   * those of the page's sources, under a heading, and anchors each entry as
+   * `<activity>-<id>` so the in-text citations can link to it. The entries
+   * keep the letters the whole page gives them, which is what the text cites.
+   */
+  activity?: string;
 }
 
-const { page, ids, linked = false } = Astro.props;
+const { page, ids, linked = false, activity } = Astro.props;
 
 if (!page && !ids) throw new Error('<References> needs either `page` or `ids`.');
 if (page && !citations[page]) throw new Error(`No citations recorded for page: ${page}`);
 
-const entries = resolve(ids ?? citations[page!]);
+if (activity && !(page && ids)) throw new Error('<References activity> needs `page` and `ids`.');
+
+const uncited = activity ? ids!.filter((id) => !citations[page!].includes(id)) : [];
+if (uncited.length) throw new Error(`Not recorded for ${page}: ${uncited.join(', ')}`);
+
+const entries = activity
+  ? resolve(citations[page!]).filter((ref) => ids!.includes(ref.id))
+  : resolve(ids ?? citations[page!]);
 
 // Titles for the backlinks. Read from the collection rather than hard-coded so
 // a page that gets renamed cannot leave a stale label behind.
@@ -53,11 +67,12 @@ const italics = (s: string) =>
     .replace(/_([^_]+)_/g, '<em>$1</em>');
 ---
 
+{activity && <h4 class="references__heading">References</h4>}
 <div class="references">
   <ul>
     {
       entries.map((ref) => (
-        <li id={linked ? ref.id : undefined}>
+        <li id={activity ? `${activity}-${ref.id}` : linked ? ref.id : undefined}>
           <Fragment set:html={`${italics(ref.author)} (${ref.label}).`} />{' '}
           <Fragment set:html={italics(ref.rest)} />
           {ref.url && (
@@ -84,6 +99,17 @@ const italics = (s: string) =>
 </div>
 
 <style>
+  /* An in-text citation lands here, below the sticky nav, and the entry it
+     points at is marked so it can be told from its neighbors. */
+  .references li {
+    scroll-margin-top: 8rem;
+  }
+
+  .references li:target {
+    background: var(--accent-soft);
+    border-radius: var(--r-sm);
+  }
+
   /* The list itself is styled with the rest of the prose in `[...slug].astro`,
      where the hanging indent lives. Only the backlink line is local. */
   .references__cited {

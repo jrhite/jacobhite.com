@@ -312,10 +312,20 @@ const groups = tabs.reduce<Group[]>((acc, tab) => {
 
     const fromHash = () => {
       const id = decodeURIComponent(location.hash.slice(1));
-      return entries.find((e) => e.panel.id === id) ?? null;
+      const target = id ? document.getElementById(id) : null;
+      return entries.find((e) => e.panel.id === id || e.panel.contains(target)) ?? null;
     };
 
-    select(fromHash() ?? entries[0]);
+    // The browser looked for the hash while its panel was still hidden, so a
+    // link to something inside one has to be followed again.
+    const reveal = (entry: Entry) => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (id !== entry.panel.id) document.getElementById(id)?.scrollIntoView();
+    };
+
+    const initial = fromHash();
+    select(initial ?? entries[0]);
+    if (initial) reveal(initial);
 
     rail.addEventListener('click', (event) => {
       const tab = (event.target as HTMLElement).closest<HTMLAnchorElement>('[data-tab]');
@@ -344,7 +354,9 @@ const groups = tabs.reduce<Group[]>((acc, tab) => {
     // A link elsewhere on the page pointing at an activity should open it.
     addEventListener('hashchange', () => {
       const entry = fromHash();
-      if (entry) select(entry);
+      if (!entry) return;
+      select(entry);
+      reveal(entry);
     });
   }
 </script>
