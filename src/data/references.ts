@@ -1489,6 +1489,48 @@ export const references: Reference[] = [
     rest: '_What is differentiated instruction?_ Reading Rockets.',
     url: 'https://www.readingrockets.org/topics/differentiated-instruction/articles/what-differentiated-instruction',
   },
+  {
+    id: 'illinois-center-school-improvement-2016',
+    author: 'Illinois Center for School Improvement.',
+    date: '2016, January 4',
+    rest: '_Ask the expert: Multi-tiered system of supports - MTSS vs RtI_ [Video]. YouTube.',
+    url: 'https://www.youtube.com/watch?v=xfP_o6m47P4',
+  },
+  {
+    id: 'moreland-university-nd-data-triangulation',
+    author: 'Moreland University.',
+    date: 'n.d.',
+    rest: '_Case study: Data triangulation_ [Activity resource, Module 5, Unit 3]. TEACH-NOW.',
+    url: 'https://docs.google.com/document/d/1SXBsCFrrKk4_7ocSCoHUkuucVvx3T6dr/edit',
+  },
+  {
+    id: 'prescott-2025',
+    author: 'Prescott, J.',
+    date: '2025, September 12',
+    rest: '_What is the difference between MTSS vs. RTI?_ HMH.',
+    url: 'https://www.hmhco.com/blog/what-is-the-difference-between-mtss-vs-rti',
+  },
+  {
+    id: 'project-lee-2021',
+    author: 'Project LEE, Project ELLIPSES, & Project ELITE².',
+    date: '2021',
+    rest: '_Meeting the needs of English learners with and without disabilities: Brief 4, Fostering collaborative partnerships with families of English learners within a multitiered system of supports._ U.S. Office of Special Education Programs.',
+    url: 'https://meadowscenter.org/wp-content/uploads/2023/02/ELITE-Series2-Brief4.pdf',
+  },
+  {
+    id: 'talkingpoints-nd',
+    author: 'TalkingPoints.',
+    date: 'n.d.',
+    rest: '_TalkingPoints for teachers._',
+    url: 'https://talkingpts.org/teachers',
+  },
+  {
+    id: 'thompson-2020',
+    author: 'Thompson, S., Morley, K., Hine, M. C., Shuster, B. C., Haynes, B., Axelroth, T., Davis, A. D., Lloyd, B. P., & Carter, E. W.',
+    date: '2020',
+    rest: '_Check-in/check-out (CICO): A tier II intervention for schools implementing RTI2-B._ Tennessee Behavior Supports Project at Vanderbilt University.',
+    url: 'https://vkc.vumc.org/assets/files/resources/tbsp-cico.pdf',
+  },
 ];
 
 /**
@@ -1798,6 +1840,12 @@ export const citations: Record<string, string[]> = {
     'edutopia-2020-ubd',
     'mctighe-2012',
     'pendergrass-2013',
+    'illinois-center-school-improvement-2016',
+    'moreland-university-nd-data-triangulation',
+    'prescott-2025',
+    'project-lee-2021',
+    'talkingpoints-nd',
+    'thompson-2020',
   ],
   'module-6': [
     'iris-center-2010',
