@@ -18,12 +18,14 @@ export const TABS = [
   { id: 'u1a2', group: 'Unit 1 · Understanding, Designing, and Administering Assessments', label: 'Activity 2: Formal and informal literacy assessments' },
   { id: 'u2a1', group: 'Unit 2 · Evaluating Student Performance', label: 'Activity 1: Progress monitoring and identifying student needs' },
   { id: 'u2a2', group: 'Unit 2 · Evaluating Student Performance', label: 'Activity 2: Monitoring and assessing components of fluency' },
+  { id: 'u3a1', group: 'Unit 3 · Data Driven Instruction', label: 'Activity 1: Diagnostic assessments for differentiation' },
   { id: 'references', label: 'References' },
 ];
 
 Module 5 is about student assessment: checking for understanding as a lesson
-unfolds, choosing, giving and acting on formal and informal measures, and
-monitoring progress for students who need more support.
+unfolds, choosing, giving and acting on formal and informal measures,
+monitoring progress for students who need more support, and using data to group
+students and adjust instruction.
 
 <ActivityTabs tabs={TABS}>
 
@@ -321,6 +323,61 @@ Fill in the chart after each reading. Write your level (1–4) for each row of t
 A parallel rubric helps me give corrective feedback because it turns a general comment, such as “read more fluently,” into a specific next step. Brookhart (2013) explains that rubrics describe a performance instead of judging it, and that using them formatively can show students what to do next. Each row of my rubric uses the same wording at every level and changes only how much or how often, so a student can see exactly what separates Level 2 from Level 3. Separate rows also keep me from treating speed as fluency. When I recently timed two adult volunteers, the one who read much faster ran some words together and scored lower on a separate comprehension test. That was only two people, but it fits Rasinski's (2006) concern that a narrow focus on reading rate can produce faster readers who do not understand more. For that reason, my rubric scores accuracy, rate, and prosody separately and also checks technical terms and understanding.
 
 For example, suppose a Grade 10 student reads 150 words of a passage about `for` loops in one minute and makes four errors. She reads 97% of the words correctly (Level 3) and pronounces the technical terms well, but she often reads past periods and runs code into the next sentence, so her prosody is at Level 2. I would tell her, “You read 97% of the words correctly, including *iterate* and *sequence*. In prosody, you are at Level 2 because your voice sometimes matched the punctuation. To reach Level 3, draw a slash at each comma and period and on both sides of `for i in range(5)`. Listen to me read the first two sentences, then read them again and pause at each slash.” She would write that goal in her growth chart, practice with a partner, and record a second reading. We would then compare both recordings with the same descriptions, so the feedback leads to practice and visible growth instead of ending with a score.
+
+</Fragment>
+
+<Fragment slot="u3a1">
+
+### Unit 3, Activity 1: Diagnostic assessments for differentiation
+
+A reflection on the data I plan to collect during clinical practice, and how it
+will shape my groups and my teaching.
+
+#### Grade and subject
+
+I will teach high school computer science (grades 9–12). My clinical practice begins in March 2027 at an international school in Chiang Mai, Thailand, so this reflection describes how I plan to use data with that class. I expect a wide range of experience, both with coding and with English. My example is an introductory Python unit on loops and functions that ends with each student building a small program.
+
+#### What data I might collect
+
+I will start from the end of the unit. McTighe and Wiggins (2012) describe planning backward in three stages: the desired results, the evidence, and then the learning plan. Edutopia (2020) also recommends starting with the outcome. In practice, I will write the final project rubric first and then build the pre-assessment and the formative checks from the same objectives, so I can compare results from beginning to end.
+
+- **Pre-assessment (before the unit):** a short, ungraded task (predict what a loop prints, fix a broken loop, write a small function) and a survey on coding experience, languages, and interests. It tells me what students can already do and where to begin.
+- **Formative: exit tickets (end of most lessons)** in Google Forms, with one code question and one "what is still confusing?" question. They tell me who needs help tomorrow, and with what.
+- **Formative: coding work (weekly)** in GitHub Classroom, including saved versions and automatic test results. It tells me how students work and where they get stuck, not only the finished code.
+- **Formative: notes from short conferences (each student at least every two weeks),** where students walk me through their code. They tell me whether students understand the code they submit.
+- **Summative: final project (end of the unit)** scored with a rubric, with a short explanation of how it works. It tells me whether students can use the skills on a new problem.
+
+#### Why I selected this data
+
+I chose several sources because one alone can mislead me. A program can pass every test even when the student cannot explain it, especially now that AI tools can write code. A student who is still learning English may understand loops well but struggle to write about them. Children's Literacy Initiative (2015) suggests looking for patterns by comparing notes with student work and other assessments, and I want to do the same with code.
+
+I also want the pre-assessment to be short and useful. Brighton (n.d.) explains that a pre-assessment that tries to measure too much takes more time and is less helpful, and that its format should fit what students will do at the end of the unit. Because my students will finish by writing a program, my pre-assessment asks them to write some code, not only answer multiple-choice questions.
+
+Finally, every student needs a fair way to show what they know. Brookhart and Lazarus (2017) stress that decisions should be based on the individual student, not on a disability category. Students can answer by speaking, drawing a flowchart, or writing code, and they can use a glossary or extra time when they need it.
+
+#### How I might group students
+
+Pendergrass (2013) describes a teacher who sorted short quizzes into three piles and used them to form groups that changed from day to day. I would use a similar system:
+
+- **Ready to extend:** students who answer everything correctly.
+- **Almost there:** students with one or two specific mistakes, such as a loop that runs one time too many.
+- **Building the foundation:** students who cannot yet follow what a loop does step by step.
+
+These groups are temporary and based on one skill. I will form them again after new exit tickets, so no student gets a permanent label. I will also check why an answer was wrong. A student who misread the question needs language support, not easier coding. For pair programming and projects, I will use mixed groups so that students can learn from each other's strengths and interests.
+
+#### How I might change my instruction
+
+- **If about a third of the class or more misses the same idea,** I will reteach it to everyone in a new way, such as acting out a loop or tracing it on paper.
+- **If only a few students miss it,** I will meet with them in a small group while the others code.
+- **If almost everyone has it,** I will shorten the next lesson and move on.
+
+Each group will work toward the same objective with different support. The foundation group will trace and complete partly written code with me. The middle group will fix programs that contain their common mistakes. The extension group will design a harder feature or combine functions in a new way. I also like how the teacher in Pendergrass's (2013) article previewed the next topic with the students who struggled, so that they could help lead the next lesson. I want to try this with my foundation group because it builds confidence as well as skill.
+
+The Colorado Department of Education (n.d.) describes data-driven instruction as a regular cycle of assessing, analyzing, and adjusting, supported by teachers looking at data together. During clinical practice, I plan to review my data each week with my mentor teacher and choose one change for the following week. After the final project, I will compare each student's results with the pre-assessment to see who grew, who still needs support, and what I should teach differently next time.
+
+#### Closing thought
+
+In my years as a software engineer, I learned to test early and often instead of waiting until launch day to find out what was broken. Formative assessment follows the same idea. The final project tells me how the unit went, but the small checks along the way tell me what to change while there is still time to help.
 
 </Fragment>
 

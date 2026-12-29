@@ -19,8 +19,8 @@ This file is the parity contract. Every row below has a home on the new site.
 | 4 | Module 2 (ED 502) | `/module/module-2-ed-502` | H1 + link to "IDEA Categories" Doc. Since extended here with a recording and the digital citizenship activity | `/portfolio/module-2` |
 | 5 | Module 3 (ED 503) | `/module/module-3-ed-503` | **Placeholder** — H1 only. Since written up here, with three recordings, an infographic, the ISTE self-assessment (carried over from the U3A2 submission Doc, which was linked on the Moreland platform rather than the Google Site), and Unit 4's UDL lesson plan and case study questionnaire (likewise carried over from their submission Docs) | `/portfolio/module-3` |
 | 6 | Module 4 (ED 504) | `/module/module-4-ed-504` | **Placeholder** — H1 only. Since written up here: the whole Learning Environment Plan, carried over from its submission Doc and kept in `src/components/lep/` and `src/data/lep.ts`, so each step shows both in its Module 4 activity and at `/portfolio/clinical-practice/learning-environment-plan`; plus the Unit 2 reflection and the Unit 3 seating post | `/portfolio/module-4` |
-| 7 | Module 5 (ED 505) | `/module/module-5-ed-505` | **Placeholder** — H1 only | `/portfolio/module-5` |
-| 8 | Module 6 (ED 506) | `/module/module-6-ed-506` | **Placeholder** — H1 only | `/portfolio/module-6` |
+| 7 | Module 5 (ED 505) | `/module/module-5-ed-505` | **Placeholder** — H1 only. Since written up here, carried over from the activity submission Docs | `/portfolio/module-5` |
+| 8 | Module 6 (ED 506) | `/module/module-6-ed-506` | **Placeholder** — H1 only. Since started here, in progress, carried over from the activity submission Docs | `/portfolio/module-6` |
 | 9 | Clincal Practice | `/clincal-practice` | H1 "Clinical Practice" + Merrill framework + 2 refs | `/portfolio/clinical-practice` |
 | 10 | InTASC Standards | `/intasc-standards` | H1 + **broken** Drive embed. Since written up here | `/portfolio/intasc-standards` |
 
@@ -95,7 +95,7 @@ Two of these are **cohort collaborative documents containing other students' nam
 ## Parity checklist
 
 - [x] Every page from the original has a home here (10/17) — the seven M.Ed. pathway pages were dropped on purpose, not missed
-- [x] Every placeholder carried over, and still visibly a placeholder — except Modules 3 and 4, which have since been written up and are marked complete
+- [x] Every placeholder carried over, and still visibly a placeholder — except Modules 3 to 6, which have since been written up or started and are marked complete
 - [x] Every image downloaded and committed to `src/assets/original/`
 - [x] Every outbound link recorded
 - [ ] Decide what to do about the two cohort Google Docs (see above)

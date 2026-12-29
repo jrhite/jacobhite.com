@@ -1,0 +1,166 @@
+---
+/**
+ * Module 6, Unit 2, Activity 1: how one literacy lesson changes for each of the
+ * eight case study students. One card per student with the four areas side by
+ * side, for the same reason as `FluencyRubric`: five columns of sentences
+ * neither fit the reading column nor survive a phone.
+ */
+const areas = ['Process', 'Product', 'Content', 'Environment'];
+
+const students = [
+  {
+    name: 'Alex',
+    profile: 'Below average reader · Limited English',
+    strategies: [
+      'I split the 20-minute reading into three short chunks with a quick check-in after each one, so I can refocus him before he gets frustrated.',
+      'He tells me his answer aloud first, then completes the character chart with sentence starters (“At first, Jonas is… Later, he…”). I give feedback privately, starting with what worked.',
+      'A shorter excerpt at his reading level with audio. I pre-teach key character trait words using pictures.',
+      'A seat near me and away from distractions, beside a supportive partner, with a quiet signal he can use when he needs a break.',
+    ],
+  },
+  {
+    name: 'Bella',
+    profile: 'Advanced reader · Fluent English',
+    strategies: [
+      'She annotates independently with a deeper question: what causes Jonas to change, and what does it cost him? She shares one idea with a partner before the class discussion.',
+      'She writes a paragraph comparing two turning points for Jonas. A short checklist and a time limit show her when the work is good enough to be finished.',
+      'A longer, more complex section of the novel, where she also looks at how symbols connect to Jonas’s development.',
+      'A consistent partner and an assigned group role, so she can join in without having to start the interaction herself.',
+    ],
+  },
+  {
+    name: 'Chris',
+    profile: 'Average reader · Fluent English',
+    strategies: [
+      'He uses think-pair-share and writes ideas on sticky notes before the discussion. I tell him ahead of time which question I will ask him.',
+      'He chooses between a written response and a private audio recording, so he can show his thinking without speaking in front of the class.',
+      'The grade-level excerpt with three guiding questions in the margin. I give him a heads-up before any emotionally heavy scene.',
+      'A group of no more than three, a calm corner he can use when stressed, and a check-in card to let me know privately how he is doing.',
+    ],
+  },
+  {
+    name: 'David',
+    profile: 'Below average reader · Limited English',
+    strategies: [
+      'He previews the text with me in a small group, then follows a visual checklist and chooses the order of his tasks. Having some control helps reduce defiance.',
+      'He chooses between a storyboard with captions and the character chart with sentence frames. He shares it with me or his partner, not the whole class.',
+      'A shortened excerpt with a glossary in his home language. He chooses which of two Jonas scenes to read.',
+      'A posted, predictable schedule, one familiar partner instead of a large group, and permission to move to a quiet space when he feels anxious.',
+    ],
+  },
+  {
+    name: 'Emily',
+    profile: 'Proficient reader · Fluent English',
+    strategies: [
+      'I give her the role of discussion facilitator. She invites others to speak and sums up their ideas, which puts her talkativeness to good use and builds listening.',
+      'She creates an “interview with Jonas,” live or recorded, that shows how he changes and includes two quotes from the text.',
+      'The grade-level excerpt, with an added focus on how another character’s actions influence the changes in Jonas.',
+      'Discussion norms posted on the wall, with stems for disagreeing respectfully (“I see it differently because…”). She sits where I can give her a quiet cue.',
+    ],
+  },
+  {
+    name: 'Fiona',
+    profile: 'Advanced reader · Fluent English',
+    strategies: [
+      'She sets her own goal for the reading and uses a simple planner with mini-deadlines. I check in once at the halfway point.',
+      'She chooses between two options, a short essay or an annotated character map. Two choices give her independence without making the decision overwhelming.',
+      'She reads a more challenging section and compares Jonas’s development with a character from another book she has read.',
+      'A quiet independent work space first, then a partner. I let her know in advance that I will ask for her idea, so she has time to prepare.',
+    ],
+  },
+  {
+    name: 'Grace',
+    profile: 'Proficient reader · Limited English',
+    strategies: [
+      'I model one row of the character chart, we do the next one together, and then she works alone. I coach her to change “I can’t do this” to “I can’t do this yet.”',
+      'She writes her analysis using a word bank and claim-and-evidence sentence frames. I assess her ideas, not her grammar.',
+      'She keeps the grade-level text because she reads proficiently. I add a glossary of academic words and idioms to support her English.',
+      'A small, supportive group where everyone has a set turn to speak, with stems such as “I’d like to add…” to help her build assertiveness.',
+    ],
+  },
+  {
+    name: 'Henry',
+    profile: 'Below average reader · Limited English',
+    strategies: [
+      'I build in movement: he reads in five-minute chunks with a timer, then gets up to add sticky notes to chart paper on the wall.',
+      'He puts picture and emotion cards in order to show how Jonas changes, then explains them to me aloud, pointing to one line in the text for each.',
+      'A very short excerpt with audio and pictures, plus a feelings word chart to help him name what Jonas is feeling.',
+      'Flexible seating or a standing spot near me, away from distractions, with short scheduled movement breaks and one patient partner.',
+    ],
+  },
+];
+---
+
+<ol class="plan">
+  {
+    students.map((s) => (
+      <li class="student">
+        <h5 class="student__name">
+          {s.name} <span class="student__profile">{s.profile}</span>
+        </h5>
+        <dl class="student__strategies">
+          {s.strategies.map((strategy, i) => (
+            <div>
+              <dt>{areas[i]}</dt>
+              <dd>{strategy}</dd>
+            </div>
+          ))}
+        </dl>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .plan.plan {
+    list-style: none;
+    padding: 0;
+    margin: var(--s-5) 0 0;
+    display: grid;
+    gap: var(--s-3);
+  }
+
+  .plan > li.student {
+    margin-top: 0;
+    padding: var(--s-4) var(--s-5);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    background: var(--bg-raised);
+  }
+
+  .student__name {
+    font-family: var(--f-display);
+    font-size: var(--t-lg);
+  }
+
+  .student__profile,
+  .student__strategies dt {
+    font-family: var(--f-mono);
+    font-size: var(--t-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-faint);
+  }
+
+  .student__profile {
+    margin-left: var(--s-2);
+  }
+
+  .student__strategies {
+    margin: var(--s-3) 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: var(--s-3) var(--s-4);
+    font-size: var(--t-sm);
+  }
+
+  .student__strategies dt {
+    margin-bottom: var(--s-1);
+    color: var(--accent);
+  }
+
+  .student__strategies dd {
+    margin: 0;
+  }
+</style>
