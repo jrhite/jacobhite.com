@@ -1407,6 +1407,90 @@ export const references: Reference[] = [
     url: 'https://doi.org/10.1080/00405849109543502',
   },
   {
+    id: 'access-center-2005',
+    author: 'The Access Center.',
+    date: '2005',
+    rest: '_Early reading assessment: A guiding tool for instruction._ Reading Rockets.',
+    url: 'https://www.readingrockets.org/topics/assessment-and-evaluation/articles/early-reading-assessment-guiding-tool-instruction',
+  },
+  {
+    id: 'carnes-2025',
+    author: 'Carnes, J.',
+    date: '2025, June 23',
+    rest: 'Using Padlet for video discussions. _Padlet Blog._',
+    url: 'https://padlet.blog/using-padlet-for-video-discussions/',
+  },
+  {
+    id: 'cast-2020',
+    author: 'CAST.',
+    date: '2020',
+    rest: '_UDL tips for assessment._',
+    url: 'https://www.cast.org/resources/tips-articles/udl-tips-assessment/',
+  },
+  {
+    id: 'commonlit-2026',
+    author: 'CommonLit.',
+    date: '2026, July 30',
+    rest: '_What accessibility tools and reading supports does CommonLit provide on texts and lessons?_',
+    url: 'https://support.commonlit.org/article/436-what-tools-and-supports-does-commonlit-provide-for-english-language-learners',
+  },
+  {
+    id: 'international-dyslexia-association-2020',
+    author: 'International Dyslexia Association.',
+    date: '2020',
+    rest: '_Dyslexia basics._',
+    url: 'https://dyslexiaida.org/dyslexia-basics/',
+  },
+  {
+    id: 'kilbane-2023',
+    author: 'Kilbane, C., & Milman, N.',
+    date: '2023, June 26',
+    rest: 'Differentiated learning and technology: A powerful combination. _Educational Leadership, 80_(9).',
+    url: 'https://www.ascd.org/el/articles/differentiated-learning-and-technology-a-powerful-combination',
+  },
+  {
+    id: 'microsoft-education-2023-reading-progress',
+    author: 'Microsoft Education.',
+    date: '2023',
+    rest: '_Building reading foundational skills: A guide to Reading Progress and Reading Coach in Teams for educators._ Microsoft Education Blog.',
+    url: 'https://www.microsoft.com/en-us/education/blog/2023/06/building-reading-foundational-skills-a-guide-to-reading-progress-and-reading-coach-in-teams-for-educators/',
+  },
+  {
+    id: 'microsoft-education-2023-immersive-reader',
+    author: 'Microsoft Education.',
+    date: '2023',
+    rest: '_Differentiate and build student agency with Reading Coach in Immersive Reader._ Microsoft Education Blog.',
+    url: 'https://www.microsoft.com/en-us/education/blog/2023/02/differentiate-and-build-student-agency-with-reading-coach-in-immersive-reader/',
+  },
+  {
+    id: 'moreland-university-nd-sample-passages',
+    author: 'Moreland University.',
+    date: 'n.d.',
+    rest: '_Sample reading passages_ [Activity resource, Module 5, Unit 4]. TEACH-NOW.',
+    url: 'https://platform-user-content.s3.us-west-2.amazonaws.com/activity_resources/Sample_Reading_Passages.pdf',
+  },
+  {
+    id: 'sedita-2022',
+    author: 'Sedita, J.',
+    date: '2022, July 24',
+    rest: 'Reading assessment basics. _Keys to Literacy._',
+    url: 'https://keystoliteracy.com/blog/reading-assessment-basics/',
+  },
+  {
+    id: 'six-stages-nd',
+    author: '_The six stages of second-language acquisition_ [Activity resource, Module 5, Unit 4].',
+    date: 'n.d.',
+    rest: 'TEACH-NOW.',
+    url: 'https://platform-user-content.s3.amazonaws.com/activity_resources/TheSixStagesofSecond.pdf',
+  },
+  {
+    id: 'wayground-2026',
+    author: 'Wayground.',
+    date: '2026, May 20',
+    rest: '_Accommodations available on Wayground._',
+    url: 'https://help.wayground.com/support/solutions/articles/158000404955-accommodations-available-on-wayground',
+  },
+  {
     id: 'brighton-nd',
     author: 'Brighton, C. M.',
     date: 'n.d.',
@@ -1846,6 +1930,18 @@ export const citations: Record<string, string[]> = {
     'project-lee-2021',
     'talkingpoints-nd',
     'thompson-2020',
+    'access-center-2005',
+    'carnes-2025',
+    'cast-2020',
+    'commonlit-2026',
+    'international-dyslexia-association-2020',
+    'kilbane-2023',
+    'microsoft-education-2023-reading-progress',
+    'microsoft-education-2023-immersive-reader',
+    'moreland-university-nd-sample-passages',
+    'sedita-2022',
+    'six-stages-nd',
+    'wayground-2026',
   ],
   'module-6': [
     'iris-center-2010',
@@ -1863,7 +1959,7 @@ export const citations: Record<string, string[]> = {
  * so Pólya files under P and The IRIS Center under I.
  */
 const sortKey = (r: Reference) =>
-  [r.author.replace(/^The\s+/i, ''), r.date, r.rest]
+  [r.author.replace(/^_?The\s+/i, ''), r.date, r.rest]
     .map((s) =>
       s
         .normalize('NFD')
